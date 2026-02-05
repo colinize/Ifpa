@@ -1,0 +1,19 @@
+# Generated output files
+ifpa_registration_trends.json
+*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.so
+.env
+venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
